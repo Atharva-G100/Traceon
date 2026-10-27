@@ -1,0 +1,7 @@
+This is an intentionally plain ASCII text sample.
+Look closely at the ends of the following lines.
+first clue     	 	
+second clue 	    	
+third clue   	 	 
+fourth clue 		    
+These trailing spaces and tabs are a clue, not a stegsnow payload.

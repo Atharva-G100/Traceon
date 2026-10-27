@@ -5,4 +5,4 @@
 *.yml text eol=lf
 examples/*.png binary
 examples/*.jpg binary
-examples/trailing-whitespace.txt -text
+examples/trailing-whitespace.txt -text -whitespace
