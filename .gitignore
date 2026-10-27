@@ -8,7 +8,6 @@ __pycache__/
 build/
 dist/
 reports/
-docs/INTERVIEW_PREP.md
 .pytest_cache/
 .coverage
 htmlcov/

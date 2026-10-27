@@ -135,16 +135,7 @@ and report export. A GitHub Actions workflow is supplied for Linux and Windows.
 See [the verification notes](docs/VERIFICATION.md) for the recorded environments
 and external-tool integration coverage.
 
-## Portfolio use and roadmap
-
-A factual description of this implementation:
-
-> Developed an AI-assisted Python security investigation CLI, with a first module
-> for file and steganography analysis, signature-based tool routing, bounded
-> subprocess execution, and evidence reports in JSON and Markdown.
-
-Adapt this description to your actual contribution and the behavior you have
-personally verified.
+## Roadmap
 
 Future modules: a bounded personal web scraper, native image channel/bit-plane
 exports, audio spectrograms, supplied-password workflows, and decoding helpers.
