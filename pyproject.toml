@@ -15,5 +15,8 @@ classifiers = [
 ]
 dependencies = []
 
+[project.scripts]
+traceon = "traceon.cli:main"
+
 [tool.setuptools.packages.find]
 where = ["src"]
